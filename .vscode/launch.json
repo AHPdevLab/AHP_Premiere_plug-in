@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "type": "uxp-script",
+            "request": "launch",
+            "name": "Debug UXP Script: index.js",
+            "script": "${workspaceFolder}/index.js",
+            "app": "PS",
+            "userArgs": []
+        }
+    ],
+    "version": "0.2.0"
+}
